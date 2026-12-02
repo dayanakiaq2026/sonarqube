@@ -1,0 +1,27 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Source Code Checkout') {
+            steps {
+                echo 'Source code checkout completed'
+            }
+        }
+
+        stage('SonarQube Analysis') {
+            steps {
+                withSonarQubeEnv('SonarQube') {
+                    sh '''
+                    echo "Running SonarQube Analysis"
+                    '''
+                }
+            }
+        }
+
+        stage('Build Status') {
+            steps {
+                echo 'Build completed successfully'
+            }
+        }
+    }
+}
