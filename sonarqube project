@@ -1,0 +1,4 @@
+sonar.projectKey=sonarqube-task
+sonar.projectName=sonarqube-task
+sonar.sources=.
+sonar.sourceEncoding=UTF-8
